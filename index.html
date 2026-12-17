@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VYTRIX 27 | Official Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #08090d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  background: #101116;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  color: #fff;
+}
+
+.logo span {
+  color: #ed2638;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 430px;
+  padding: 90px 20px;
+  text-align: center;
+  background: radial-gradient(circle, #351019, #08090d 70%);
+}
+
+.hero p {
+  color: #ccc;
+  letter-spacing: 4px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 12vw, 90px);
+  font-weight: 900;
+  margin: 20px 0;
+  color: white;
+  text-shadow: 0 0 25px #e5263a;
+}
+
+.hero h1 span {
+  color: #ed2638;
+}
+
+.hero h3 {
+  color: #aaa;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: #e5263a;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.section-title span {
+  color: #ed2638;
+}
+
+.subtitle {
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.houses {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.house {
+  padding: 28px 10px;
+  border-radius: 10px;
+  background: #17191f;
+  border: 1px solid #383838;
+}
+
+.house h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.house p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.mayura { border-bottom: 4px solid #ed2638; }
+.hansa { border-bottom: 4px solid #f3d52b; }
+.paravi { border-bottom: 4px solid #28bb65; }
+.lihini { border-bottom: 4px solid #2789f5; }
+
+.score {
+  max-width: 600px;
+  margin: auto;
+  padding: 35px 15px;
+  background: #17191f;
+  border: 1px solid #444;
+  border-radius: 10px;
+}
+
+.score h2 {
+  color: #ed2638;
+  margin-bottom: 15px;
+}
+
+.score p {
+  color: #bbb;
+}
+
+.about {
+  background: #111218;
+}
+
+.about p {
+  color: #bbb;
+  max-width: 650px;
+  margin: 15px auto;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #08090d;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 13px;
+}
+
+@media(max-width: 480px) {
+  nav a {
+    margin-left: 7px;
+    font-size: 11px;
+  }
+  .hero {
+    padding: 75px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VYTRIX <span>27</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#houses">Houses</a>
+    <a href="#score">Score</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <p>VIDYARTHA NATIONAL SCHOOL · KEKIRAWA</p>
+  <h1>VYTRIX <span>27</span></h1>
+  <h3>INTER HOUSE SPORTS MEET</h3>
+  <a href="#houses" class="btn">EXPLORE EVENT</a>
+</div>
+
+<section id="houses">
+  <h2 class="section-title">OUR <span>HOUSES</span></h2>
+  <p class="subtitle">Four Houses. One Championship.</p>
+
+  <div class="houses">
+    <div class="house mayura">
+      <h3 style="color:#ed2638">MAYURA</h3>
+      <p>RED HOUSE</p>
+    </div>
+
+    <div class="house hansa">
+      <h3 style="color:#f3d52b">HANSA</h3>
+      <p>YELLOW HOUSE</p>
+    </div>
+
+    <div class="house paravi">
+      <h3 style="color:#28bb65">PARAVI</h3>
+      <p>GREEN HOUSE</p>
+    </div>
+
+    <div class="house lihini">
+      <h3 style="color:#2789f5">LIHINI</h3>
+      <p>BLUE HOUSE</p>
+    </div>
+  </div>
+</section>
+
+<section id="score">
+  <h2 class="section-title">LIVE <span>SCOREBOARD</span></h2>
+  <div class="score">
+    <h2>VYTRIX 27</h2>
+    <p>Official results and house points</p>
+    <p style="margin-top:15px">SCOREBOARD COMING SOON</p>
+  </div>
+</section>
+
+<section class="about">
+  <h2 class="section-title">ABOUT <span>VYTRIX 27</span></h2>
+  <p>
+    VYTRIX 27 is the Inter House Sports Meet
+    of Vidyartha National School, Kekirawa.
+    Four houses come together to celebrate
+    sportsmanship, teamwork and excellence.
+  </p>
+</section>
+
+<footer>
+  <p>VYTRIX 27 | VIDYARTHA NATIONAL SCHOOL</p>
+  <p style="margin-top:8px">KEKIRAWA · SRI LANKA</p>
+</footer>
+
+</body>
+</html>
